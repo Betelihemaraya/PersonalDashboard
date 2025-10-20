@@ -11,10 +11,10 @@
 **PersonalDashboard** is a comprehensive Android application designed to solve the problem of scattered personal management tools by providing a centralized hub for all home-related activities. 
 
 ### The Problem
-- **Fragmented Tools**: Users often juggle multiple apps for banking, note-taking, bookmark management, and network settings
-- **Poor Organization**: Important personal information is scattered across different platforms
-- **Inefficient Workflow**: No single entry point for managing daily personal tasks
-- **Lack of Integration**: Existing solutions don't provide a unified experience
+- **Fragmented Tools**: Users often juggle multiple apps for banking, note-taking, bookmark management, and network settings.
+- **Poor Organization**: Important personal information is scattered across different platforms.
+- **Inefficient Workflow**: No single entry point for managing daily personal tasks.
+- **Lack of Integration**: Existing solutions don't provide a unified experience.
 
 ### The Solution
 PersonalDashboard consolidates essential personal management features into a single, intuitive Android application with a modern card-based interface, making personal organization efficient and accessible.
